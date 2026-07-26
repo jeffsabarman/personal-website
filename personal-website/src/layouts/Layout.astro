@@ -42,7 +42,19 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 			<Header />
 			<!-- <Hero /> -->
 			<slot />
-		</div>		
+		</div>	
+		<script>
+			const observer = new IntersectionObserver((entries) => {
+				entries.forEach(entry => {
+				if (entry.isIntersecting) {
+					entry.target.classList.add('is-visible');
+					observer.unobserve(entry.target);
+				}
+				});
+			}, { threshold: 0.15 });
+
+			document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+		</script>	
 	</body>
 </html>
 <style is:global>
@@ -86,6 +98,49 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 		@media screen and (min-width: 2000px ) {
 			font-size: 20px;
 		}
+	}
+	@keyframes fadeUp {
+		from { opacity: 0; transform: translateY(24px); }
+		to   { opacity: 1; transform: translateY(0); }
+	}
+
+	@keyframes fadeLeft {
+		from { opacity: 0; transform: translateX(-24px); }
+		to   { opacity: 1; transform: translateX(0); }
+	}
+	@keyframes fadeRight {
+		from { opacity: 0; transform: translateX(24px); }
+		to   { opacity: 1; transform: translateX(0); }
+	}
+
+	.reveal {
+		opacity: 0;
+		animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+		animation-play-state: paused;
+	}
+
+	.reveal.is-visible {
+		animation-play-state: running;
+	}
+
+	.reveal-left {
+		opacity: 0;
+		animation: fadeLeft 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+		animation-play-state: paused;
+	}
+
+	.reveal-left.is-visible {
+		animation-play-state: running;
+	}
+
+	.reveal-right {
+		opacity: 0;
+		animation: fadeRight 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+		animation-play-state: paused;
+	}
+
+	.reveal-right.is-visible {
+		animation-play-state: running;
 	}
 	/* code {
 		font-family:

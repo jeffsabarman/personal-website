@@ -3,26 +3,29 @@ import ButtonLink from "./shared/ButtonLink.astro";
 import {linkToEmail, linkToCV} from "@utils/shared"
 
 ---
-<div class="py-[2rem] max-md:py-[1rem] flex-col space-y-[2.8rem]">
-    <!-- <div class="flex-col">
-        <p class="text-white font-thin text-sm">Hi, my name is</p>
-        <p class="text-white font-medium text-3xl">Jeffrey Triandi Sabarman</p>
-        <p class="text-orange font-semibold text-2xl">Front End Engineer</p>
+<div class="min-h-[calc(100vh-16rem)] flex items-center">
+<!-- <div class="flex items-center"> -->
+    <div class="py-[2rem] max-md:py-[1rem] flex-col space-y-[2.8rem]">
+        <!-- <div class="flex-col">
+            <p class="text-white font-thin text-sm">Hi, my name is</p>
+            <p class="text-white font-medium text-3xl">Jeffrey Triandi Sabarman</p>
+            <p class="text-orange font-semibold text-2xl">Front End Engineer</p>
+        </div>
+    </div> -->
+        <!-- <p class="text-xl max-sm:text-lg">I'm a <span class="text-dark-blue">web developer</span> pursuing a master's in <span class="text-orange">Data Science and AI</span> in Liverpool, UK</p> -->
+         <!-- <p class="text-xl max-sm:text-lg">I'm a <span class="text-dark-blue">software engineer</span> with 3+ years building web products, recently deepened with an <span class="text-orange">MSc in Data Science and AI</span>.</p> -->
+         <p class="text-xl max-sm:text-lg reveal delay1">
+            I build intuitive <span class="text-dark-blue">web interfaces</span> for <span class="text-orange">AI-powered products</span>
+         </p>
+         <p class="text-sm reveal delay2">
+            Software Engineer · London, UK
+        </p>
+        <!-- <button>Get in touch!</button> -->
+         <div class="space-x-6 reveal delay3"> 
+             <ButtonLink link={linkToEmail}>Get in touch!</ButtonLink>
+             <ButtonLink link={linkToCV} variant="secondary">View CV</ButtonLink>
+         </div>
     </div>
-</div> -->
-    <!-- <p class="text-xl max-sm:text-lg">I'm a <span class="text-dark-blue">web developer</span> pursuing a master's in <span class="text-orange">Data Science and AI</span> in Liverpool, UK</p> -->
-     <!-- <p class="text-xl max-sm:text-lg">I'm a <span class="text-dark-blue">software engineer</span> with 3+ years building web products, recently deepened with an <span class="text-orange">MSc in Data Science and AI</span>.</p> -->
-     <p class="text-xl max-sm:text-lg">
-        I build intuitive <span class="text-dark-blue">web interfaces</span> for <span class="text-orange">AI-powered products</span>
-     </p>
-     <p class="text-sm">
-        Software Engineer · London, UK
-    </p>
-    <!-- <button>Get in touch!</button> -->
-     <div class="space-x-6"> 
-         <ButtonLink link={linkToEmail}>Get in touch!</ButtonLink>
-         <ButtonLink link={linkToCV} variant="secondary">View CV</ButtonLink>
-     </div>
 </div>
 <style>
     button {
@@ -36,5 +39,14 @@ import {linkToEmail, linkToCV} from "@utils/shared"
     button:hover {
         background-color: theme("colors.dark-blue");
         /* color: theme("colors.light-orange"); */
+    }
+    .reveal.delay1 {
+        animation-delay: 0.8s;
+    }
+    .reveal.delay2 {
+        animation-delay: 1.1s;
+    }
+    .reveal.delay3 {
+        animation-delay: 1.4s;
     }
 </style>

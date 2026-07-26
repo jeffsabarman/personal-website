@@ -46,21 +46,21 @@ const projects: {title: string, year: number, image: ImageMetadata, desc: string
                     <div class="flex-col space-y-6">
                         <div class="flex-col space-y-4">
                             <div class="flex justify-between items-end">
-                            <p class="text-sm font-semibold text-dark-blue">{project.title}</p>
-                            <p class="opacity-60">{project.year}</p>
+                            <p class="text-sm font-semibold text-dark-blue reveal">{project.title}</p>
+                            <p class="opacity-60 reveal">{project.year}</p>
                             </div>
-                            <p class="text-sm">{project.desc}</p>
+                            <p class="text-sm reveal">{project.desc}</p>
                         </div>
                         <div class="flex flex-wrap">
                                 {
                                     project.techStack.map(tech => (
                                         <div class="mr-4">
-                                            <p class="text-orange">{tech}</p>
+                                            <p class="text-orange reveal">{tech}</p>
                                         </div>
                                     ))
                                 }
                         </div>
-                        <div>
+                        <div class="reveal">
                             <ButtonLink link={project.link}>View Site</ButtonLink>
                         </div>
                     </div>

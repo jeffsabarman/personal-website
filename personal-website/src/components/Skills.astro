@@ -56,15 +56,12 @@ const skills: { subsection: string; items: string[] }[] = [
         {
             skills.map(skill => (
                 <div class="flex-col space-y-2">
-                    <p class="text-sm font-semibold text-dark-blue reveal-left">{skill.subsection}</p>
-                    {/* <hr class="w-[1.2rem]" /> */}
-                    {/* <div class="flex-col space-y-2"> */}
+                    <p class="text-sm font-semibold text-primary reveal-left">{skill.subsection}</p>
                     {
                         skill.items.map(item => (
                             <p class="text-sm reveal-left">{item}</p>
                         ))
                     }
-                    {/* </div> */}
                 </div>
             ))
         }
@@ -72,31 +69,4 @@ const skills: { subsection: string; items: string[] }[] = [
     <p class="text-sm reveal-left">
         <span class="font-medium">Currently exploring:</span> C# and .NET
     </p>
-    <!-- {
-        skills.map(skill => (
-                <div class="flex-col space-y-6">
-            <p class="text-sm">
-                {skill.subsection}
-            </p>
-            <div class="grid grid-cols-3 max-md:grid-cols-2 gap-[1rem]">
-                {
-                    skill.skillItems.map(skillItem => (
-                        // <div class="box">
-                        //     <p class="">{skill}</p>
-                        // </div>
-                        <ButtonLink link={skillItem.link} fullwidth>{skillItem.text}</ButtonLink>
-                    ))
-                }
-            </div>
-    </div>
-            ))
-        } -->
 </div>
-<style>
-    hr {
-        /* background-color: #295F98; */
-        background-color: #F6995C;
-        border: none;
-        height: 0.16rem;
-    }
-</style>

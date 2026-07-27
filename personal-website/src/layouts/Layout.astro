@@ -16,7 +16,6 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 		<meta charset="UTF-8" />
 		<meta name="description" content="Astro description" />
 		<meta name="viewport" content="width=device-width" />
-		<!-- <link rel="icon" type="image/svg+xml" href="/favicon.svg" /> -->
 		<link rel="apple-touch-icon" sizes="180x180" href="/favicon_io/apple-touch-icon.png">
 		<link rel="icon" type="image/png" sizes="32x32" href="/favicon_io/favicon-32x32.png">
 		<link rel="icon" type="image/png" sizes="16x16" href="/favicon_io/favicon-16x16.png">
@@ -40,7 +39,6 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 	<body>
 		<div class={`px-[26vw] py-[2.4rem] flex flex-col space-y-[6rem] ${layoutResponsive}`}>
 			<Header />
-			<!-- <Hero /> -->
 			<slot />
 		</div>	
 		<script>
@@ -58,43 +56,26 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 	</body>
 </html>
 <style is:global>
-	/* :root {
-		--accent: 136, 58, 234;
-		--accent-light: 224, 204, 250;
-		--accent-dark: 49, 10, 101;
-		--accent-gradient: linear-gradient(
-			45deg,
-			rgb(var(--accent)),
-			rgb(var(--accent-light)) 30%,
-			white 60%
-		);
-	} */
 	:root {
-		/* background-color: #292B3C; // dark mode */
-		/* background-color: #FCF8F3; */
-		/* background-color: #FFFFFF; */
-		--background: #FFFFFF;
-		--text-color: theme("colors.gray.600");
-		--color-dark-blue: #295F98;
+		--color-background: #FFFFFF;
+		--color-text: theme("colors.gray.600");
+		--color-primary: #295F98;
 	}
 	.dark {
-		--background: #292B3C;
-		--text-color: theme("colors.gray.300");
-		/* --color-dark-blue: #3a85d4; */
-		--color-dark-blue: #4999ee;
+		--color-background: #292B3C;
+		--color-text: theme("colors.gray.300");
+		--color-primary: #4999ee;
 	}
 	body {
-		background-color: var(--background);
-		color: var(--text-color);
+		background-color: var(--color-background);
+		color: var(--color-text);
 	}
 	html {
 		font-family: poppins, sans-serif;
 		font-size: 16px;
-		color: #41444B;
 		@media screen and (max-width: 640px ) {
 			font-size: 14px;
 		}
-
 		@media screen and (min-width: 2000px ) {
 			font-size: 20px;
 		}
@@ -103,7 +84,6 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 		from { opacity: 0; transform: translateY(24px); }
 		to   { opacity: 1; transform: translateY(0); }
 	}
-
 	@keyframes fadeLeft {
 		from { opacity: 0; transform: translateX(-24px); }
 		to   { opacity: 1; transform: translateX(0); }
@@ -112,45 +92,28 @@ const layoutResponsive = "max-[1450px]:px-[20vw] max-[1050px]:px-[14vw] max-[800
 		from { opacity: 0; transform: translateX(24px); }
 		to   { opacity: 1; transform: translateX(0); }
 	}
-
 	.reveal {
 		opacity: 0;
 		animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
 		animation-play-state: paused;
 	}
-
 	.reveal.is-visible {
 		animation-play-state: running;
 	}
-
 	.reveal-left {
 		opacity: 0;
 		animation: fadeLeft 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
 		animation-play-state: paused;
 	}
-
 	.reveal-left.is-visible {
 		animation-play-state: running;
 	}
-
 	.reveal-right {
 		opacity: 0;
 		animation: fadeRight 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
 		animation-play-state: paused;
 	}
-
 	.reveal-right.is-visible {
 		animation-play-state: running;
 	}
-	/* code {
-		font-family:
-			Menlo,
-			Monaco,
-			Lucida Console,
-			Liberation Mono,
-			DejaVu Sans Mono,
-			Bitstream Vera Sans Mono,
-			Courier New,
-			monospace;
-	} */
 </style>

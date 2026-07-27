@@ -1,6 +1,5 @@
 ---
 import SectionTitle from "./shared/SectionTitle.astro";
-// import {Image} from "astro:assets"
 import SWPCImage from "@assets/swpc.webp"
 import ComicWikiImage from "@assets/comic-wiki.webp"
 import WeddingInvitationImage from "@assets/wedding-invitation.webp"
@@ -42,11 +41,10 @@ const projects: {title: string, year: number, image: ImageMetadata, desc: string
         {
             projects.map(project => (
                 <div class="flex-col gap-4">
-                    {/* <Image src={project.image} alt={project.title} /> */}
                     <div class="flex-col space-y-6">
                         <div class="flex-col space-y-4">
                             <div class="flex justify-between items-end">
-                            <p class="text-sm font-semibold text-dark-blue reveal">{project.title}</p>
+                            <p class="text-sm font-semibold text-primary reveal">{project.title}</p>
                             <p class="opacity-60 reveal">{project.year}</p>
                             </div>
                             <p class="text-sm reveal">{project.desc}</p>
@@ -55,7 +53,7 @@ const projects: {title: string, year: number, image: ImageMetadata, desc: string
                                 {
                                     project.techStack.map(tech => (
                                         <div class="mr-4">
-                                            <p class="text-orange reveal">{tech}</p>
+                                            <p class="text-accent reveal">{tech}</p>
                                         </div>
                                     ))
                                 }
@@ -72,11 +70,11 @@ const projects: {title: string, year: number, image: ImageMetadata, desc: string
 <style>
     .box-project {
         height: 24rem;
-        background-color: theme(colors.dark-blue);
+        background-color: theme(colors.primary);
     }
     .box-tech {
         padding: 0.5rem;
-        border: 0.1rem solid theme(colors.orange);
+        border: 0.1rem solid theme(colors.accent);
         border-radius: 0.2rem
     }
 </style>

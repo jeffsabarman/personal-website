@@ -6,31 +6,14 @@ import ThemeToggle from "./ThemeToggle"
 ---
 
 
-<!-- <div class="sticky top-0">
-    <div class=" flex justify-between items-center py-4 px-60"> 
-        <div>
-            <h1 class="logo">JTS</h1>
-        </div>
-        <div class="flex gap-12 items-center">
-            <a class="menu-text text-sm font-normal">About</a>
-            <a class="menu-text text-sm font-normal">Experience</a>
-            <a class="menu-text text-sm font-normal">Work</a>
-            <a class="menu-text text-sm font-normal">Contract</a>
-            <Icon name="ion:contrast" class="text-base text-white cursor-pointer" />
-        </div>
-    </div>
-</div> -->
 <div class="flex justify-between items-center h-16">
-    <!-- <div class="hover:cursor-pointer"> -->
     <div class="">
-        <p class="text-sm name-text text-dark-blue font-semibold reveal-left no-delay">Jeffrey</p>
-        <p class="text-sm name-text text-orange font-semibold ml-8 reveal-right no-delay">Sabarman</p>
+        <p class="text-sm text-primary font-semibold reveal-left no-delay">Jeffrey</p>
+        <p class="text-sm text-accent font-semibold ml-8 reveal-right no-delay">Sabarman</p>
     </div>
     <div class="flex justify-center space-x-6 items-center reveal no-delay">
         <div class="flex space-x-20">
-            <!-- <p class="text-sm">About</p> -->
-            <!-- <p class="text-sm">Projects</p> -->
-            <p class="text-sm hover:cursor-pointer hover:text-dark-blue" id={idContactMenu}>Contact</p>
+            <p class="text-sm hover:cursor-pointer hover:text-primary" id={idContactMenu}>Contact</p>
         </div>
         <div class="flex items-center">
             <ThemeToggle client:load />
@@ -38,18 +21,6 @@ import ThemeToggle from "./ThemeToggle"
     </div>
 </div>
 <style>
-    .logo {
-        /* color: #FF7F3E; */
-        font-size: xx-large;
-    }
-    .menu-text {
-        color: white;
-        text-decoration: dashed;
-        cursor: pointer;
-    }
-    .name-text {
-        /* color: #E8ECF1 */
-    }
     .no-delay {
         animation-delay: 0;
     }

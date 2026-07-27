@@ -6,10 +6,7 @@ interface ThemeToggleProps {
 }
 
 const ThemeToggle: React.FC<ThemeToggleProps> = ({ }) => {
-    // const [mode, setMode] = useState("")
     const [theme, setTheme] = useState<string>("dark");
-
-    // const theme = window.localStorage.getItem("theme")
 
     useEffect(() => {
         setTheme(localStorage.getItem("theme") ?? "dark");
@@ -25,8 +22,8 @@ const ThemeToggle: React.FC<ThemeToggleProps> = ({ }) => {
     return theme ? <button onClick={toogleTheme}>
         {
             theme === "dark" ?
-                <Sun className="hover:text-dark-blue" size="1.4rem" /> :
-                <Moon className="hover:text-dark-blue" size="1.4rem" />
+                <Sun className="hover:text-primary" size="1.4rem" /> :
+                <Moon className="hover:text-primary" size="1.4rem" />
         }
     </button> : <div style={{ width: "1.4rem", height: "1.4rem" }}></div>
 }

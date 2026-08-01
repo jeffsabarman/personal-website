@@ -2,11 +2,15 @@
     --color-background: #FFFFFF;
     --color-text: theme("colors.gray.600");
     --color-primary: #295F98;
+    --color-accent: #F6995C;
+    --color-accent-light: #EF9C66;
 }
 .dark {
     --color-background: #292B3C;
     --color-text: theme("colors.gray.300");
     --color-primary: #4999ee;
+    --color-accent: #F6995C;
+    --color-accent-light: #EF9C66;
 }
 body {
     background-color: var(--color-background);

@@ -7,9 +7,8 @@ export default {
   theme: {
     extend: {
       colors: {
-        white: "#ffffff",
-        "accent": "#F6995C", // orange
-        "accent-light": "#EF9C66", // light orange
+        "accent": "var(--color-accent)", // orange
+        "accent-light": "var(--color-accent-light)", // light orange
         "primary": "var(--color-primary)" // dark blue
       }
     },

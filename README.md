@@ -1,5 +1,7 @@
 # Personal Website
 
+Live site: https://jeffrey-sabarman.netlify.app/
+
 A personal portfolio website showcasing my background, selected projects, and technical skills.
 
 Built with Astro, React, TypeScript, and Tailwind CSS.

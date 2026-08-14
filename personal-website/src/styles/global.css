@@ -4,6 +4,8 @@
     --color-primary: #295F98;
     --color-accent: #F6995C;
     --color-accent-light: #EF9C66;
+    --animation-duration: 1.5s;
+    --animation-delay: 0.6s;
 }
 .dark {
     --color-background: #292B3C;
@@ -40,7 +42,7 @@ html {
 }
 .reveal {
     opacity: 0;
-    animation: fadeUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.5s forwards;
+    animation: fadeUp var(--animation-duration) cubic-bezier(0.16, 1, 0.3, 1) var(--animation-delay) forwards;
     animation-play-state: paused;
 }
 .reveal.is-visible {
@@ -48,7 +50,7 @@ html {
 }
 .reveal-left {
     opacity: 0;
-    animation: fadeLeft 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    animation: fadeLeft var(--animation-duration) cubic-bezier(0.16, 1, 0.3, 1) var(--animation-delay) forwards;
     animation-play-state: paused;
 }
 .reveal-left.is-visible {
@@ -56,9 +58,12 @@ html {
 }
 .reveal-right {
     opacity: 0;
-    animation: fadeRight 0.6s cubic-bezier(0.16, 1, 0.3, 1) 0.3s forwards;
+    animation: fadeRight var(--animation-duration) cubic-bezier(0.16, 1, 0.3, 1) var(--animation-delay) forwards;
     animation-play-state: paused;
 }
 .reveal-right.is-visible {
     animation-play-state: running;
+}
+.delay-offset-200 {
+    animation-delay: calc(var(--animation-delay) + 0.2s);
 }

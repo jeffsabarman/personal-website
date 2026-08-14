@@ -8,14 +8,12 @@ const { text } = Astro.props;
 ---
 <div class="flex-col space-y-2">
     <p class="text-base reveal-left">{text}</p>
-    <hr class="w-[2.4rem] reveal-left" />
+    <hr class="w-[2.4rem] reveal-left delay-offset-200" />
 </div>
 <style>
     hr {
-        /* background-color: #295F98; */
         background-color: #F6995C;
         border: none;
         height: 0.16rem;
-        animation-delay: 0.5s;
     }
 </style>
